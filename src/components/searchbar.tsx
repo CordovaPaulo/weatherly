@@ -1,4 +1,5 @@
 'use client';
+
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 
@@ -11,7 +12,7 @@ export default function SearchBar() {
         const q = query.trim();
         if (!q) return;
         // navigate to the weather page with the query as a search param
-        router.push(`/students/weather?query=${encodeURIComponent(q)}`);
+        router.push(`/weather?query=${encodeURIComponent(q)}`);
     }
 
     return (

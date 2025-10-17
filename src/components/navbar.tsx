@@ -10,9 +10,9 @@ export default function Navbar({ activePage }: NavProps) {
   const router = useRouter();
 
   const links = [
-    { href: "/students", label: "Home" },
-    { href: "/students/weather", label: "Weather" },
-    { href: "/students/about", label: "About" },
+    { href: "/", label: "Home" },
+    { href: "/weather", label: "Weather" },
+    { href: "/about", label: "About" },
   ];
 
   const handleNavigation = (href: string) => {
